@@ -1,0 +1,37 @@
+{
+  "generator_version": 1,
+  "sizes": [
+    10,
+    100,
+    500,
+    1000,
+    5000,
+    10000
+  ],
+  "widths": [
+    100,
+    1000
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "families": [
+    "bimodal",
+    "equal",
+    "half_boundary",
+    "heavy_tail",
+    "narrow_tall",
+    "negative_corr",
+    "perfect_rows",
+    "positive_corr",
+    "uniform",
+    "wide_short"
+  ],
+  "orders": [
+    "shuffled"
+  ],
+  "instance_count": 360,
+  "rotation": false
+}
