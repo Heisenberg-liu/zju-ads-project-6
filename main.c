@@ -78,4 +78,3 @@ int main()
     printf("%d",sum_height);
     free(squares);
 }
-

@@ -1,0 +1,14 @@
+{
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "AMD64 Family 26 Model 68 Stepping 0, AuthenticAMD",
+  "python": "3.13.9",
+  "numpy": "2.3.5",
+  "scipy": "1.16.3",
+  "compiler": "MSVC 19.44.35207 x64",
+  "flags": "/O2 /std:c11 /W3",
+  "repetitions": 5,
+  "warmup": 1,
+  "exact_seconds": 3.0,
+  "source_sha256": "bed6855e862e696c6d9e07f0a63e6ada9b9b58061a795df986b2d83fee184a7e",
+  "files": 360
+}

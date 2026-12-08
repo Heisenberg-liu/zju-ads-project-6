@@ -1,0 +1,186 @@
+[
+  {
+    "file": "half_boundary_n10_W100_s0_shuffled.txt",
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "seconds": 2.6468401000001904,
+    "lb": 396,
+    "ub": 396
+  },
+  {
+    "file": "negative_corr_n10_W100_s0_shuffled.txt",
+    "status": 1,
+    "message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+    "seconds": 3.001976399999876,
+    "lb": 185,
+    "ub": 217
+  },
+  {
+    "file": "uniform_n10_W100_s0_shuffled.txt",
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "seconds": 0.18691430000035325,
+    "lb": 172,
+    "ub": 172
+  },
+  {
+    "file": "half_boundary_n10_W100_s1_shuffled.txt",
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "seconds": 0.38015270000050805,
+    "lb": 355,
+    "ub": 355
+  },
+  {
+    "file": "negative_corr_n10_W100_s1_shuffled.txt",
+    "status": 1,
+    "message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+    "seconds": 3.0024523000001864,
+    "lb": 141,
+    "ub": 173
+  },
+  {
+    "file": "positive_corr_n10_W100_s1_shuffled.txt",
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "seconds": 2.4264259000001402,
+    "lb": 410,
+    "ub": 410
+  },
+  {
+    "file": "uniform_n10_W100_s1_shuffled.txt",
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "seconds": 0.16808990000026824,
+    "lb": 244,
+    "ub": 244
+  },
+  {
+    "file": "half_boundary_n10_W100_s2_shuffled.txt",
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "seconds": 1.2054368999997678,
+    "lb": 293,
+    "ub": 293
+  },
+  {
+    "file": "heavy_tail_n10_W100_s2_shuffled.txt",
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "seconds": 0.19036510000023554,
+    "lb": 120,
+    "ub": 120
+  },
+  {
+    "file": "negative_corr_n10_W100_s2_shuffled.txt",
+    "status": 1,
+    "message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+    "seconds": 3.0029364000001806,
+    "lb": 194,
+    "ub": 223
+  },
+  {
+    "file": "positive_corr_n10_W100_s2_shuffled.txt",
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "seconds": 0.40649039999971137,
+    "lb": 478,
+    "ub": 478
+  },
+  {
+    "file": "uniform_n10_W100_s2_shuffled.txt",
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "seconds": 0.2204970000002504,
+    "lb": 318,
+    "ub": 318
+  },
+  {
+    "file": "half_boundary_n10_W1000_s0_shuffled.txt",
+    "status": 1,
+    "message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+    "seconds": 3.002536300000429,
+    "lb": 2782,
+    "ub": 2878
+  },
+  {
+    "file": "negative_corr_n10_W1000_s0_shuffled.txt",
+    "status": 1,
+    "message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+    "seconds": 3.0024006000003283,
+    "lb": 2440,
+    "ub": 2618
+  },
+  {
+    "file": "uniform_n10_W1000_s0_shuffled.txt",
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "seconds": 1.4485828999995647,
+    "lb": 2894,
+    "ub": 2894
+  },
+  {
+    "file": "bimodal_n10_W1000_s1_shuffled.txt",
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "seconds": 0.009497900000496884,
+    "lb": 3941,
+    "ub": 3941
+  },
+  {
+    "file": "half_boundary_n10_W1000_s1_shuffled.txt",
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "seconds": 2.19207920000008,
+    "lb": 3722,
+    "ub": 3722
+  },
+  {
+    "file": "heavy_tail_n10_W1000_s1_shuffled.txt",
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "seconds": 0.166608599999563,
+    "lb": 2214,
+    "ub": 2214
+  },
+  {
+    "file": "negative_corr_n10_W1000_s1_shuffled.txt",
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "seconds": 0.21122009999999136,
+    "lb": 1562,
+    "ub": 1562
+  },
+  {
+    "file": "positive_corr_n10_W1000_s1_shuffled.txt",
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "seconds": 0.25550189999921713,
+    "lb": 2126,
+    "ub": 2126
+  },
+  {
+    "file": "bimodal_n10_W1000_s2_shuffled.txt",
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "seconds": 0.03909250000015163,
+    "lb": 2850,
+    "ub": 2850
+  },
+  {
+    "file": "half_boundary_n10_W1000_s2_shuffled.txt",
+    "status": 1,
+    "message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+    "seconds": 3.001996799999688,
+    "lb": 2587,
+    "ub": 2588
+  },
+  {
+    "file": "negative_corr_n10_W1000_s2_shuffled.txt",
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "seconds": 2.1753318000000945,
+    "lb": 1694,
+    "ub": 1694
+  }
+]
